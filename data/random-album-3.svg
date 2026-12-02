@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APcgfSlLE1XD1FeX0NhZT3c7ERQoXYj0FO19AJ5pjCARDLJn/nmucfrSxS+YTmKSPGPvrjNeO6x481DVLpjaXs9jCp/diI4z9fWtbRvifcCeKDVYUdPuvKgww98dD+ldbwdRRvYz9ornqdBOKhSVZEV0YMrAEMOhB70/Oa47Ghyb6/CnWTH51ieKtbS88L30EcnzOg49twJ/SuPl1eFeWnB9lOazp9cZsiGMEdCZOc/hXrQwtmmYOeljS8LRWtrH9vvrWKeMttXzCNq/XPFa/iB/D+o6fcnSrS3EkUfmCSFgMNxkYrjtLiiu72OC5kUQA5YM5UDkD5ffmjXLW3tbwC1ULE4JGGJ/n2znFbuCdXd3/AST9nzdD1geMtL0mwtYbm9QSrEimOP5ypCjrjpWlYeKLHUohJa3kbj+6Thh+B5rwMcU5Wxzkg1nLAwa31BVWS+Ui/eSQ+pp6tbhgI1+b1fpTLljkjcetVq7LXMjdsb6G1uFnaFZGQHbheN3aoNTliv7zz8eUu1VJIIzhQP6VSgv7m3TZHMwT+71FE9/cXMYSSVio7dBUeztLmL53y8vQaUhH/LUfQA1CSM8UlFakH//2Q=="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APYAnHK549aY8foKlK+wpG6cqCK45e3U7rb5W/Mtctjz/wAZeLNS027fS9Fhha9CBjLICwXIzgKOp6deK43wh8TPEMPiOLTdfBuLeVhES0YR4yTw3AGR9a7Q6a0niXVbmB0hvInwryKWXacN0+lXrzR/7e1CFLrTrUxfIWmH3mUcsPbkD86OepezOhU4clzriMcZpQBTlQKAAAABgCnqvFdhyC4pG5GB1oB9qZasHt43zksoJP1oA5rULDytXuZw+0zhNw7HA9u9a+jJi3fOSwONxOc1cntorgguPmHANSwxpBHsQYHX61ioNT5uhs6idPlHAClGMUmQKTNbGJgjWl/v0mm6jI9mpRSQrMv5GvMD4gI6PVNvFNzY3JEUm6GUE7ScbWB5x9c/pWdRySvEqKu7Hp6eKpmuWhbTrlCoJ5K5IBxwM+tXINbnuJVQWN0g6lpFAAH59a8qTxYpjV9kquwGZE2nGTn68fSgeLUhBk8+5klJKqGAUdeuOwrNyq26By3dj12TUXRd7AhfU1D/AGyvrXli+KJpolLuQDzjNOXxCcffrWHNb3hM/9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Na Medida do Impossível: Ao Vivo no Inhotim (Deluxe Edition)</tspan></p><p
+    ><tspan template-id="title">Så mycket bättre 2022 - Tolkningarna - EP</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Fernanda Takai</tspan></p><div
+    ><tspan template-id="artist">Anna Ternheim</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
