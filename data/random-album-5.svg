@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/API9F8Oaj4g1WbT9MWFp1YhUkcLuIznBP0NWJfC89pq15p9zsEtrEXkMZyAfSp9JmuIJ9UMLmMSRuWCORzn612NjI03iLxNNNGZWSBVYbuVTBzjPTkL+fvSbA8ye2ZbM3aYCLN5QA6njOa1dT0SXTtSjsRtJkkiXJAP31B/rWhPFYro08AeAiOXzY3Eu0O5CZGTjoC3y9se1dN4n8uTVrW4kFuhSdHUFygO2JNgA/izjt19s0gOUvfDjjUPEcSSrGmjJ5y4wNxDqmP8Ax6tDxfo66T4S0i/D7byUQ8g8kGPdn9R+dai/ZLuXxXNN5CxXMuy52z/6tTMpDZxhQen/AOqo/Hs73PhXTo5EASMwKM5CjEIAwe/GD70AV/Dd1/wjuo3B1HTPtCtKS8EmAhXkDdx07/lXeaZrNrf6Z4u1u00w20ogELky792SCABtGB9Sa818UePrLVtRvHtLKUQToqBnbawA9hnPT1qfw78QNL0fw3qunTWl5JJdyBk+YEbcKMMc+xqfesVoVNN8NeIPEOniOxtJWYXR3SkAKilRkn2Fd34l8JX+qPttp0P9n3ccdxISdoUQx5IB565qLwb8S9A03Rtanu5PJne4DwW5XLMgVRgdv4fWuev/AIvSJcaxBp1iHstQvPtPmTMVkA2qNuAcY+Wpak9guN07T9Wn0Pxvb2sLPIfs5CFfmK+azE/kua373w9ceJ/CepWdtMudNvLUMzHptt1Vvx5J/CqvhX4maRDp3iiXUcWt3ewqttEoYhisbAcgepFcloPxM1DQdM1WzhsbeRtRk8x5mLbkOAOB+HenaTEcRTj5fYt+QpVC7W3ZzjK05zG+4gbTgYH861EMPl5GC3XngUAIc/f/AAHapZDEWj2j7oAb39acWUPMwBCyAgD05zQBCFU4+/z7UyrMbpGYw6ZKlt3PXIxUZVFkUqSV96AP/9k="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAC8AMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APc6KKgurqO1j3yHHBwKG0ldjSbdkT0Vivq5mYCA7vmx8o61JDeXbEEkBc9G5NcrxdNO25t9Xna7Naio4ZlmTKnnHI9KkrpjJSV0YtNOzFrntUeKa9dXQN5ZC/NyPy/Ouhrm9agnW7d1fCSDcMLn0H0rHE35DfDW5yNSSSGCjAzjpinCdSMK245/hHFU4Y1LLklhnJ3nPTr7D/69XIccEhmIx8uMEjGa8yabO1pIv2Esn2kAgBT75rXrNs4cyhsYCHOTzkc1pV34OMo07M4K7TloJUc8CXEXlyDIzkHuD6ipKK63roZJ21RmtprFj+8LDOc5x+FSpY7c9Bzwep/zzV2is/ZRL9rIaiCNQq9qdRRWmxmf/9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Ballads 'n' Bullets</tspan></p><p
+    ><tspan template-id="title">Beautiful Distortion</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">In Legend</tspan></p><div
+    ><tspan template-id="artist">The Gathering</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
