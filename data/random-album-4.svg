@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAC8AMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APZYEG05715V8ZJZGn02z5EOxpM9ic4/QD9a9Q+1wQfLJMiH0LYrlPG+iWHiiyjjN4sd1ASYmBB5PUEenFUyEeEPZlWKEbdvBLVKn2dju8w8DaD0IIrtdN8MTXYuba98giRiBMAd6lfQfQVrzeFtFstLNsyxzSPzuIAYe9YuolodKpN6o7XwLqi6p4PsW3Mzwr5UhZcfMv8APtXUHawJY5rnPC1rDp+iW1vAwaMLncO5Jyav3NzuOxGyo6kVstjnY+dPNXYYphg53xkDP61SMO0shhuDk43OQfx61sEgKB7VVdw5IB6HFMR5t4v0u40+3l1CBn8pWUyKpIzk4zx9awDqZ1FIbWHeG/5aylduFH8Ir1fUtNW/jKPIfLKkGPs/1rlf+EVjsrldsbfMfl56+1Y1o21SOqhK/utnT+HYG/sC3jJI3KSPpk1cNuwIAGR7Uun2wtlASTKqNpXtkDt6Vc3AEk1slojmk7ybEkkCxs7EAKMk1mF/J+YnKHkN2INT3dygt1XP3ztxjrWXdM1vZSGKQrGqkldufy9KEI1kcMoI5p0iB0C8ZzkH+6fWsnSNTivbcJE2ZEUBsjGfetJWOSG44pjJ0REQKvAHSq91cFMIq7mLAY700mdYyVcEZwMj1qpKtzDvfzlZtp++nI/KmI//2Q=="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APAMUYqcJzV7SIlOrWpdQVWVSQ3Tr3ppDHWnhrWL1/JtLGWa4K7zEgy6r2yO2fes2W0uIJZIpoJI5I22ujqQVPoQehr6c0z4flvDWhC2vNj3LCe+Kn/Xs/zEt6gDgD6+privF2qxP4+n03S5caZaoqvtPDbAocsf4wRlfmz29BSndbGigmr3PF7eWW2nWaFikinIIr0jRNZsdT0lkkCx30YO5SM59x7fy+hrg7mAR3UqjsxFJE0tvMssTFHU5BFbUqjg/IITcGNVdwBqePMb5WorX5lxW5o2kDVbpoTKIgkTyknHIUZwMkDP4/meDMSFudRoXijXL7Sk0y0vpIbiBTsk83YFAznJ7Aqf/HB61jz3lvpNrPBbyfaL2cgTXH8Kgc7Vz7857kD0q5c+BNdtLeMEJmQ/PDES7LgkDIA56E8dAKYngbV5VyvkyuxAXZICO33j0BwwOOap2k7Nm6donI7NzmkZMAmtGWye1mlhlAEkblGwcjIOKoXZ2IRRNWMZEdsm1xXRaf58DF7eV4nZSpZDg4PUVjwhTBFkxqyp5pO8ZcE4A9iMVpjVLaEzeVEwwDsDXKEDAHXjnn6VEKsFug5XudNFIHgTFqqmM5Uh2GOMHvTbgBbbbFAInxtR0Y5Qeg56VzsGtXiTgyTWbIAQFSULzkDPP1q9d64n2eLypIGdyBzMo2/Uf/Xro9tT7GiaKtxGSu5sknqScmsG8Xc5rory+tJIhEn2SKRc/Otzu3E/h/nNY88tgsyB34ABcpIGDfTjisZVYyInF3P/2Q=="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Небеса Европы</tspan></p><p
+    ><tspan template-id="title">Eurovision Song Contest: Düsseldorf 2011</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Alexander Rybak</tspan></p><div
+    ><tspan template-id="artist">Various Artists</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
