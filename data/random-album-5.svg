@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APCD0xjn1q5p1vBO0izKSxAEY37Bn64xn0BxVsaY5xwa0LKwvLZybdmQOME4/wA/nXRJNrQUFrqinBoEk2FEqbiV446EAk9e2alHhuXd/wAfEf39hBxkc4zjP1/Kux0zw7NLZy3LEIsKFmOMYAFSR6Al3pkWpQOXt5CdpIAYEHnOPesnOaeskdPsU18D+88/vdKns4opZsASLkf4fXBBrNZetdpqukuAVAJB5+71rmJbYxuQwrdTutXc5JwaeiaOpQJkfN+VbdpLAsQUuMd+RXHWN0v2TazquwkYJpWvo0vEZWLDyyDjNJ0ozhd9TWniJU5aHcXl3FF4b1H7RetdOYtsMe7CoScBiM8kZp+kXa2fhy2BO13kdmKuMyLnABB44/rXGx3DS6HNyC8roqqTg7V5Y/yqO51M/Y7e1RMLCrksCcktyf6VxSowlLl6HUsTKK5jt7ySGWM4Zcn0Irlrq1tTIWIyfQAAVT+0NNqEaRzDaIix6460t5JPb28jkdFOGGeK6IYOEItq5NTMKlRpOxk2LIxyzbM4YAdz0/pT7hRc3EMcecAnLjkH2rOgY7AGOwqeuR0q4rI0QWKXbIG3Enp/OoVRqHIc/Km7jHSa5dEgnR1Q/KqHofXmpI2ikZVlnBlJwSOp9qaf3koGYosfxIST/wDWqVYpZZyY1gZic7gSOfXHrWdyrIitpYlu5Cc7WG0bh0q1qCBLIvtI+YKeD9asPFGlqkMjt5mPmbB59ulZN/JKsKxMxZFPAOeK1hWfI4siVJKSkf/Z"
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/ANnxF8StK0q4ktZphvUcgcn6V5Z4g+I9vqQMdvaysem5yFFYWraXda140vraHAImYF3+6oGcZNZt5pMdjp7m4kxf+cAsKOrL5eDkkjnOcUAZtxIZbh5CCCxzg1p2mizy2V7KVbzrcxjyVI3fNkZx7Hbke/tWQcg4PUVpw61LHJJIYUaSVAkrZI3jj078dfc+tAFuy8PXlzqcVpKnlh3KbtwxnoPzOBn3rIlGyV1ww2sRhuo+vvV8a5cCXftBAcOgLH5SMcZ7jj/OagvL/wC2BiYI43d98jrnLtz1z9TQB6/Hbppvj7U7eeNVaSYsCR1BORUviLwdpt4JdQkmSEBecHGa4bxP44k1XxcdVihMMasFVT1K+9Q+JPFNxfQLEsrCLHTPWgDldSWFL+VIDmMHANVR1oYlmJPU0goAfRSZooA3PEd5od5qk0+jW9zBbM3yxzAZA/AmsaWYyYH8I6UkzRvIzRoUU9FznFJEyrIC+dvOcDNADKKti4hxkq27joBj3pPtEO37jbseg65/wFAFaippXiaNRGHDBiSWx04x/KoaAP/Z"
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Arcane Astral Aeons</tspan></p><p
+    ><tspan template-id="title">Yesterday's Tomorrow</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Sirenia</tspan></p><div
+    ><tspan template-id="artist">Sad Alice Said</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
