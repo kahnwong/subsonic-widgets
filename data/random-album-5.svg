@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/ANnxF8StK0q4ktZphvUcgcn6V5Z4g+I9vqQMdvaysem5yFFYWraXda140vraHAImYF3+6oGcZNZt5pMdjp7m4kxf+cAsKOrL5eDkkjnOcUAZtxIZbh5CCCxzg1p2mizy2V7KVbzrcxjyVI3fNkZx7Hbke/tWQcg4PUVpw61LHJJIYUaSVAkrZI3jj078dfc+tAFuy8PXlzqcVpKnlh3KbtwxnoPzOBn3rIlGyV1ww2sRhuo+vvV8a5cCXftBAcOgLH5SMcZ7jj/OagvL/wC2BiYI43d98jrnLtz1z9TQB6/Hbppvj7U7eeNVaSYsCR1BORUviLwdpt4JdQkmSEBecHGa4bxP44k1XxcdVihMMasFVT1K+9Q+JPFNxfQLEsrCLHTPWgDldSWFL+VIDmMHANVR1oYlmJPU0goAfRSZooA3PEd5od5qk0+jW9zBbM3yxzAZA/AmsaWYyYH8I6UkzRvIzRoUU9FznFJEyrIC+dvOcDNADKKti4hxkq27joBj3pPtEO37jbseg65/wFAFaippXiaNRGHDBiSWx04x/KoaAP/Z"
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAC8AMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APONOlDWYhkMbAvhMnBTn9Rk5rsNOtJLRGsEMKGLIaSIBzISeTuYd8dsdBXnqgxyfoR613Oiy2r2cc7XEsTqQH3Ybj19h780pDR1aeErCe3lSdQ4cgs8nLDJOec/j/Opf+EM00LC7RsTGAqqSAeM4PHeqsni+00GJZnhe+LsdqhwoUA9fzNdRbeIdH1cWkVlCrTTwSTpul4V1xlXH0JPXtWLlJK5ajd2PN9a8OW+jyLcRbnwTuUvtDcc5x2IOK5a4hGpwy3SxCIxvtCopIAx/wDWrvtaS8+yTG/jXGSAUO5cdsYrgJLhIQjhNrxybsocZ9KunJyVwnDldik1vIrDcCMetX9M1GKwu1aSPdGeGGeo9K6xrK1mTyp49qnkOBzUUXheyu1cWtwplHRZBgmruQZV/Ha6sk93HcuqrEfKg2+nPPt1Nc7FPstJY5GdWyDGyt9QQfqDXaaro1xo3h24+QbpcLI4PAUn1/KuP8mMWbRhkklLbsjn5cetJD9DrbXXDe+FltJI1BhXYD/eA6H61zF08eGOwAbuBmrWkg/YZY25UjIrKu8K52uWXPWiKs2Nu6Nyx8TToAkwWaINgb15+ma0hfwPOssBmt37Iy5XPpmuNadNnlLkJnPPPNSrevlQZGIXs3I+lUQd1rGuGXRTp+75LmRFkXqoGckg/hSXmi6Xf6taPbWscVq8fzLGduNvcj3B59a459WjLWpjgAEWWdezN/hT016+jZmVUyAQB2Gf1qeV9B3OjSGy02S7mIjEe9o1RzgNjgn865K7eFpmKKNh5GOM1t3MmgTMge8uoyEChGi8zBzyc8dc56VkXUekmOR4b24aUD5I3gwD9Tn60RQNn//Z"
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Yesterday's Tomorrow</tspan></p><p
+    ><tspan template-id="title">Myrskyntuoja</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Sad Alice Said</tspan></p><div
+    ><tspan template-id="artist">Teräsbetoni</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>

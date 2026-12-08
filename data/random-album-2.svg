@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APLZJC59qReaaaAap7jHgbs1pwaFq0tt9pTT7owkEhxGccVZ8KWCXmsxGdf9HjO589/avoGy1Gxlg8iKaMuijMZ4Kj6HtWM6vK7G8KLlHmZ8wOTn09qtWUSzyBSoJw+PfCE/zAq54rggh8T6klqVMC3DbdhyMHnj8zUWhusWqW8suPKjYl8jPBGDx361une3YyS1atdmZ3pVzSmlQZP6USVmSjvfBaWD272l9FujuP4wcMp9iOldxHoei22n3VqL0rKIPmkZwGCDB6dxgc+teY6FdXGg3kEt1C5tJeQ4XIHrVrxd4gS5gS0tLxLlGz+8U5ZEP8JJGf17VxtSc7I9G8FTu9GkcocmaST76Enr3FbOjHShA/2yS9il3ceTCrrtx6lhzWQcrEEwctwKkWcwsVAyCtdtSPu8qOOhPlnduwzTtMu9WuHgs4/MlVDIVzjgED+ta48IapFKd4iCi4lg3AkjMYJZgcdPlYA9yKxoZzZmRcygtgZjfacdxn8a3LDxFeXF1I8t1dNKUIBaXI55PGMdS351EpaXIgrySPSNJ0G7srS3tWRcv8mCc5OcZPtzWkvhOy1G3SO4sLd1kXcG2DpjPUcg/wBa4Kw8S3dlgedP5aAnmTJ5AHXHtXc6Jrn2mDKSSbX5+/3/AMgflXA0oyuej70onj+u6f8A2Vr9xZAkpExCE9SDyP0NZUxxID7V2vxEsZDrZv1RvJkVQX64bnr+FcRLu3DOPwr0IT5oJnnVI8s2j//Z"
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APBLe2lu51hgXdIwJC5xnAz/AEq2+iahHt3QYyyr94feboPryPpVGOR4n3IxVsEZHoRg/oaspql7GVKzn5QFGQDjGMde/A59ql819DWHsre/e/kTyaDqEUUkrwgRxpvLbhjHP+FKugag8ZkWJCowCfMHU9B168j869Z+Gel2mpeFpdSuPLvJ/tDJNFLGGVAoG3g8D+vFUfipor6bDb61pJe3tnKxXEEf3I2HKkDtn0HH51Hv+Rd8PfZ/gebDw5qeCWtwoDbcs4GT+fT3rOngktpmilGHXrg5qwmq30YcLcMA7b24HX19qrSyvNIZJGLO3UnqaqPNf3iKjpW9y9/MZRRRVmR2vw1fWF1yUae8wsmjxeiMZDIc4H+8TwD25PTNeieNrI3ngPUY2eQSQhZslyd2zHB9RjP5VxfweimufEd9a+WJbSWzPnwt0bDDHHfqfzNd9rDtJoWsWITYVgliQY7AED8MZH/AaT3A+fKKKO1MCWO2mlGY42Yew/z6VKmnXkkYkS3kZCNwIGeKgWaVAAsjgDoA1PF3cqgRbiUKBgAOcAUnfoWuTrc7z4R2s48SXGqJMIY7OHDMRkMXOAv5Bj+Feq39tbXb6s3nCMtiQkjjO0rj6dT+NeUeFfEdl4d8KokVzbNfXN4XlhlVvkQABSSO3DHHPWtu28XaUNFeC51WKSV5iANjZWPAAycc/wAX5iixB5JTtp8sN2yRT7kILuYRMGjDttYdxng08mP+z1G4eaJSdvtgc0wP/9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Queen of Africa</tspan></p><p
+    ><tspan template-id="title">Live 2019</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Maimuna</tspan></p><div
+    ><tspan template-id="artist">Mylène Farmer</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
