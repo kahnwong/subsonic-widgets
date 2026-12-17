@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APLcUuKjFwlOE6UAPxRigTJR56UAJSGka4QVGbmP3oAoLuNTKrGt7TbKzmI3xk/8Crr7PwrpVwgYRkH/AHzQB5ytvKQCFOOtBt5QCSpwOa9WTwhpw6xM3/AzUn/CI6W3WAj/ALaGgDx5kaoHVhXr154V0WCIt9n+b/fNcbqen2ELHy4yP+BGgCjp1yI3AruNI1QKoBNeZQz7SCDzWta6qY8AmgD1uK9jdQdw/OmzXyRgncK87j14hRh/1pJdeLggvQB0WraruBCtXE6jdlieaLrUi+fmrHmmLkkmgD//2Q=="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AOKtFkcp94jd647E/wBK6W0uniWNCN0u0Zz8uWOMfTrWRYhS6gEDncpHr0HY+tdrY6bAxbESOGHzL5eQOlJlRM+9vL6KzdEgaJ3TbtB6ZHqKwItUulESm5ZWVsn5jwMdf0xXdXSwfZmsknhQOpHlhRtHrk9BXPXWgW1tYtPKI5I8kIY0Ukn+XY1JTi9x17rM92qkswjBXOD1OR7Vz17fSbcYJY/eJzW7czxC22xkIyttK+XyCM9ccdqwLt43Uklc5B9P/wBdUkS2N0tka5RN7tMByAN2SMY7+1dtZXOmxwwXG+NbkyyGTL4YYC7flz/vYwK8+0K4jh2SzFmPmIVVR1555+hP1rrbXXLZSThfLQKWfcPkJB6n64AoYRNY6hpMWtPbhbVrZpFLSmVAq/J84OTk5b6YIrKS/ZtP022t2t5YSkbS+d1WQsdwIyMAHpjqO9Xhb2zTGS2DIrLlyI1GWJHBJqtqEdvDun+yCViyjBRc45z+PNFjTnRX1Iac1lIY7i2SaO1jmTYcb5cjzEHODwzDHqua5VpY2hUsAGds8cfQflirN9La+cjNb3EaKWzsXJA6jA7c1gXGoWyQW+3zkuW3eaCo2jngj8KZk9ypb3w+WFGkDfdBB5HbNb1pMbdJ0j8p4JFRDuJzgcHiuKimCvvywU8cGrwvST8pK0DTaPQvtcLAbFRI1iyG37sY7k/gOtZv9oy/uHBkwsYyQD1IHqDmuettReBiUlyCpByvrUUl/lVG8/Km08deBQJts09duTK4z5ZPTnIYe3vWJKVnhVi5U49O30qK7u3kmWWNssqgAN2rO8x0j2bgvTJXrQI//9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Until We Meet The Sky (Remastered) [Reissued-2021]</tspan></p><p
+    ><tspan template-id="title">Epica vs Attack On Titan Songs</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Solar Fields</tspan></p><div
+    ><tspan template-id="artist">Epica</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
