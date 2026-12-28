@@ -3,9 +3,9 @@ module github.com/kahnwong/subsonic-widgets
 go 1.27.5
 
 require (
-	github.com/carlmjohnson/requests v0.26.3
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/google/go-querystring v1.2.0
+	github.com/gophertools/requests/v2 v2.26.0
 	github.com/joho/godotenv v1.5.1
 	github.com/rs/zerolog v1.35.1
 	github.com/samber/slog-fiber v1.22.2

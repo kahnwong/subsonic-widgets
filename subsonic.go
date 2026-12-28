@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/carlmjohnson/requests"
 	"github.com/google/go-querystring/query"
+	"github.com/gophertools/requests/v2"
 )
 
 // auth
@@ -175,7 +175,7 @@ func getCoverBase64(coverID string) (string, error) {
 		Path("rest/getCoverArt").
 		Params(authParams).
 		Params(coverParams).
-		ToBytesBuffer(&buffer).
+		ToWriter(&buffer).
 		Fetch(context.Background())
 
 	if err != nil {
