@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APCcc8Uc0gznrVy10rUL1wtvZzuScZEZx+daq5DaWrKeSK0kvdb0iFY47m+s47hRKFSVkEg9cA+1as3hi68Om01HVo7ae1EyhrdZDlx1OcYxXX654K07W7ixl0zWZx9ohDWqXQG2SIDJ2MO6nIYHmplOzszP2lOUOa90ee2/iLXLRmMGrX0ZZdrYuG5HXHWtCbxz4ruFjEmvXuIzldsm3n3I6/jXUp8JJuN2oRt6/Nj+lWYvhdbxNiaK4nA7x3KqD+YFHtEcv1nCSe6PObOS5tWWS3nkjI5G1uldHp3iLxBZZZ5ftSH+G45x7gjBrGieK0mKTwM8inPls2Bj6YrRg1eKeQDyY0IGEGcDPvTUnE7ZUoT0kiz4q8QS6nZ2SXFusbR5ZlU8MT/9YfrXa+DXiPh2xupIQkkQkVHC4ADEE5PrXm91Ir3u64y8yscI44DdyR7enc13enXX2f4dXIe3V3sb1VERHrjIJ9eT9K7KeEnKi68nZdjhxnJTgqNNdbffudit+hGQwIp/2wdiK4ay8Q6eFCMZLZz/AAyKcfga1kvQ0YeNgyHupzWfsovY8ieFlB6o8diikkmMW9FOcMXbGKsS2F1CAoVWUjcHVhjANXZ9CSMRXKMVhkfCoD82z+9/n2q2fDUrtL5F2jIFJAlQgkdR071y3W7PrvZPlvYxtBuIY/ENtcXTDYj7hu6Fv4c+2cZr0myknsfBmob3RmutRZ03kA8DnP4AYrgIPDUxj825yiE4Urzk5xjGK6K2e6tLuDSLiFJ7BYtpYyfxMMFxx17AGvXhiqDw06Unq/U87EYOrUnGUVs1+GoRa180rSPaqDgIdwx+PrV0X1vtNwn2VZEX5mjYDK45PHOPxHasi507S7N5kiWSYE7SrqF59Pasa+iNom5IfLSXjZsPzDjjJ/wzXjxVtmdsqT5feP/Z"
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAC4AMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APNLqMvcXeC29ZXxz71WjViwDFvfmr/C3N02c4mcZPXrUaymO43rjPbIzQXYRrKUAnyZPXoaZ9klZhi3fpn7pqy95KQeVJbg/IOP0pJJruBo5JEKLINyFowAw6ZHHI96AK6xR5IKjIOCDTXiRY9yqFZWHTvzSvOZZNx25/2VAzRK3+jMfcfzoAt7c3l1nvO4/Ws+RmViORWix/0q7b/pu/X61UfLLnuKAJdPksnu4/tzutsp3SBBlmx/CPr61Y8R+Ip9f1MXEi+XBEgit4FPyxRjoo/rWUY2jII6HtSBGdiT07UAIrdqllOIWGeBj+dDDBBP5Cmv/wAe759v50AXSxM11k8md/51PZWSXEpWaQRxkbQ5OAHPC59s9fbNUbudYNSulIOBM/T60n2+MqQUagDThsLeZI9lwFcFY5UkYAo5PUeq9R7Ec9qijhtWKB43WRxtVFcsdwYA5AGRxn8qzTeR4/1QPuRTWuYm/wCWePotAXL17bCFInjVijRhnY8gMWYY/SqMh/cOPpTTcR4wFamyTq0RVQRmgD//2Q=="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">久遠の河 - Single</tspan></p><p
+    ><tspan template-id="title">Angel: Live Fast, Die Never (Music From The TV Series)</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">alan</tspan></p><div
+    ><tspan template-id="artist">Robert J. Kral</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
