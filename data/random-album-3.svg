@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AOfyc4J4ppXByBS4z1zmkUSSy+XGCzfWvGR+gjH5ByeK2k8FapdR27wtblZ13ITIf7u7HT0/Wm2+iwEKLi+HmvnbHEobOOpyT/SmXU+pW8Za11S5kt1T5QszBgo45UHjA/StY2W5zVKrlpTlb1L8Hw71FgWnMRjwMNFL0+bBzkegP44rP1zwleaFYi7k2+T8oIaQFsnPIwOnH1rAn1vXHl+TUrxFznInOaYb/UJ4jHdahdXERIbZLISM+v8AOtny2OeDxHtNXp6f8EszXOBjFb9jAbTT7eVRIJpQJXkGAFGeBk55xg49T7VzLsWU5BB966Cdl1CwWRFkKCJYi442MAuMA+g4J7596ySsjoxMnZLoU7pvNkVopvvMTJEy58teOCxxVggywiN2cswYFSmAi44ZT3H+ec02cJOXi+0eazPhUOQrn29e3H+z702EFYUSSWfgMshAOEY9Bn8u3b2oOdbGbPpdxHavcAo0ajJ2NnjIGfzNZUjHBANdhdSGPSNQaQxZMaqyp1VuAM/56iuKlfB+UZq4jdZtO5oyS7h0GPxrV0jUIJIDY3GxXBPkTNkbCccZHTpx9SKwJ2ZVGOM1VMhHGeKFEuvNPRnZX9vdxsdmVh8wMI0OFBPO7JwcH+lWLaGYLmTlY5C0gZt0YOOWx3x79/rXI2us31lGVtruWNeRhW4/Kkm1Oe7eP7ZcTTRKQShc9M8gDoKOU5W3bdFvUdTkniFmmBDG38OMMRnB4+p/Osln5wRg11Ft4n0jT41S0s7+IK2TiZCT+JHT2rL1vXbfUrW3gtormNYWZsTOrDnrjAB65/wFaKOhi6zvypaH/9k="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APHd1GaMcUgqSRc0hNOwKbigEApRyacBSKOpxQIOtXdOt7WXzWu2KRqAAwz94nAqmOhPapILjyleN8mGUAOB14OQR70nsNbmlcW1pFJdBbaQwJMYUm8zJyM9R39fapLPSYprCeafEPlpIyuH3NIygEqE9MHrkVnQ3UiqbZFRkeQMu/Pynpnj2pXu5QhiZj5qSsyupwBkYIx+AqbMq6Fvktl8uS0EgikB4kIyMHHaqqnrmkMjMiofupnH40A/KaqxDGZ4pVOOaQelHemMfuPB4z9KNzdePypvYUdqBCnpk0DpR/DijjGaQH//2Q=="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Himmel auf - Live in Dresden</tspan></p><p
+    ><tspan template-id="title">II - Those We Don't Speak Of</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Silbermond</tspan></p><div
+    ><tspan template-id="artist">Auri</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
