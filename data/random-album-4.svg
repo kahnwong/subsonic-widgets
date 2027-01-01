@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APAqswWU06F1XKg4461Am0OC4JHoO9XbciGXaWZR0bk5x+FapGVSTS0JItLbOXUn1XoRU0ulQGAyRM4PbuPpSw30MMn7yeXJ6gDdz/hV3NreklJWRwMsvK8etaJRscU6lVO72Ode3dI1k4KnjI7H0NRV1v2WFY54HXK57+hGf55rlp4vJnePqFJAPrUShynRQrqrdDT8zE4A+nanCUqm0dc8GmdqSpOix0Yt7TS9PSZhmeXADEZwe+PSp2W3v7KS5tRsmj5Bxjkf41j3d2LrT7VATuiyGH5c1Z02bybCUKNzydR0wB3rVNXt0PNlSko87fvX/X8rGl5zNZrNgZMa5B9cVkaihWxQyBd+/PHvmrTiOe1EkZYoDjaGwao36eXaxqzclshSc0Seg6MUpr1KKBCxDBiTgKB61IYk3kCJ/kPz4IPf/CoAcMDx1zUxu5S8jZH7wAMMcECsjvafQEjk8ssAdpIx75NPPmR/JghkGTjtUcUo3IJGZUQ7hgZ5/wAipWvWWRzGd277xcZJpktSuNjmmilDgcvyB2PaopppJ5C8hy3T6UGdyUPy5T7pA980x23sWwBnsBxSuUo63sf/2Q=="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AOx0uETKny+5yK6KKELtLLio7CwMQA2jpjip9SkOlaNe3pTd9mgeXb67VJrdu5milrHibRdC2JqOoRQMwyI+Wcj12jJxU+ieIdD8RAppeoQzyJ8zRcq4HrtODivBfLm1C9N7ceXd3RkEryFwyyMcHY3t2Hp06dHhLjTNQGoW4SzuxKZUdXCrGwydin04wT3zgccnX2KtvqTzH0j9mAPcU5YAi+1O0i8GqaLY6ht2/abdJtvpuUHH61POAqHFc1+hpYpW6LtzkfhUlzaRX1nNazrmKeNo3HqpGD/Oq1zKbO1aVFXduVAWOFG5guT7DOTVTUNavNLZ4mhinZNhMqrtQbt/BG4nPyjpmnr0A8T1jQL/AMH3gstTsrqbTRvAubUBROmSVXcAdpJxuJyQOBx1TR/D174xvRZaXZXlvpnygz3PzCBOCy7sDcR/CRg9jx091j1uY3NqjRRvHNbxuUQEvuZXbjnkDZjHv1qO98QyW1tNMtthY2jAjf5WwwJOfTp+Vbe1l21J5UbFtBFY2UFpANsMEaxoPRVGB/Kq80gDcn8+lYmo65eWKzRqbe5mSNXLxoQkeWUfMC2SMNkY9q0VldrOIzGNpGQFiqlRz7En+dY26lXNKMI0W11DKwwQRkEUiWlnHH5UdrAqddqxgD8vxP51AZwi+1VbhILk5lDZAxwxFKwXLfl2NiweO2ihYjaDHDzjrjgdKrTfZZZzOsMZmAAMjR/NjqOSKrNa2jo+VfnAPznnGcfzNQtp9rIwkdWyoGCHPYYFNILknlW1vCyx20KKeSFjAB+v6VVvr7yVOCBgcDpxTFihtS5hJUkActn/AD1rE1SYTK/zewwatIls/9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Skyfall - Single</tspan></p><p
+    ><tspan template-id="title">Child of Light (Original Game Soundtrack)</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Adele</tspan></p><div
+    ><tspan template-id="artist">Cœur de pirate</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>

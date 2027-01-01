@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APJtU0rUvLN9NaNCrNnzEIK8+uPWqVsNQgRrhLZ5IE4dQMjn3rqFtYUM9pNslSQYDpIQqnsR/wDXq9Yr/Yd1bm7vVgbyjMhR9jmMZ6g8OODwfwpQpt7lSrcrvHcwrfTk1Oa3ksdRW3EmSY5W2EMCOA3rzXp2jp4YttN/s2a+WTVplaTyJc7dwBxj8q80/tmLU9XN3BaxIu/ekOMBsc4x057/AFrY0e+i0/WbbVvsIfRbxiskqxbvs7HjAY5xtOMg1TpJrQaxVRNtnVT2FnpFrM093bwtv2L5nGWPTjP0rzzW9GuYXhu4LwXL3EjbuAuzGOQMng5610Wq3EesatGlrpv2uZ5WijuJ2DAHOTjsBzmtK08ASLbPdavfxq3OyDaApGeDkVLpOJf1rn3LEnjzwzZaXLa31jbMgXKRWy/PI2OBn+H/AHs/nXj11fSahqk98yBVLFtmciNc8KPYZxXUNpFlJGZJWQL/AHkPIP8AX6ViiJI7kx4DAN1x1FaanKrEMaB7uI2SyCbIbacBc4z3PetCy1G8t7W9ssSRxPJmS1zlN3qM559/1rqvDen2OqSyRCVopYrdpEwoKlh2zVeSySN5XwG5wXIH6VcZe9ZCkvduzB0W/vLDUFeC6aGRWyY9+0tjgYyMdzwa6fWPFF3qUa+fepJDjG0H7p9D71yNxE0+pFo495Y4ztBOf8ircts9vFs+zog7nHJo1CyIHlzvkICgdlHH4VEs73EigqCcbQBycVHczznMMkm7acbR0qsEd+AcDuam47HrHwyktI4tUZlh82K0cCTfgDisl5tLmfyludyckRFufr+JrjtM1a50kyraYKzIUcEZz749a6XT20WbTDJNbFL5BjzWyQW7UoRtNy7hN+6kYl7C1lqOUlMTqxYI/HepU1UOCt1GAecODxUzww31rIszl5P4c9iPeudkaWKQRhdpU4x1zVyZMT//2Q=="
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APAScU5TkVH1qRMiqWoEqdMUjinouSKVo2JIx3rZwfLcRW25GaQDBqbbtyKYV+asAFRRmtSz0i4vwWijJVQWJHYDqazInw1dhofi9dI0u5tViUySLhG2jA6Zz+Qropcl/eBtlO28OakzborN5FUZYqM4rW0nwbqepySMLKRYoj+8ZlI/AepqvoXjC50m9Nxkyg5yhPBq/wD8LKvTPLcSQpIzEbQ3RR9O5Pcmuj2kLWQpNs5LVdNubK+kiktpY8HgMpFUTHtPzcH0rW1rXrjVLgyMI49w5EaAVjFucmuSSinoJXtqVwcGnZ96b+NFZFk8b4PWm+aVNMTrSHucjrTu7AP37mzRmmcDPI4opXEf/9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Dormant</tspan></p><p
+    ><tspan template-id="title">Evanescence</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Hiraes</tspan></p><div
+    ><tspan template-id="artist">Evanescence</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
