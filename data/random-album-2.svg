@@ -127,7 +127,7 @@
             style="width:16px;margin-right:16px;white-space:pre;font-size:16px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
     >▶</p><img
             id="cover"
-            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6KjnEhhbypFjfGQzDIH1HpXM23iPUfOlW4traRd5WEQMxaTHXAwauFNzWhE6kYbnUnduGAMdzTFlzM6ErhQO/P5VXiv4mto5ppI4SyhihcZX2rMu76G6uEW0kYyAZVtuRg/0pqDbsDmt7m/RXONr93BGd9rDJswHKS5Ye+3H6VvwO0kKuzI24ZBTpilKm47hGopbBOcQvyASMDPrWfpNgsMXnOweVsruVdox9PX3q3qO3+z5y0vlKFPz4+7TNKlSbTYWRt6gFd2MZwcZ/SmrqGgNJz1OeGiWmq38qTFhNCoj3A4wBwAM+nNX10G3s/KeHzGdMDexy2R0561VutLuLHXJ9UUNJAx8wFOqHGDkenGePxrobS5S8tI7iMgq4zx+tbVKkrJp3RzUqUbtNWd/6Zkals0++gu2izFOcThfUDg4/z0ragkjlhSSEgxsMqV6YrO1zylgjL+TuZtg81dy4PXOOat6fCILRI1ZTGBhNucAfjWUtYJnRHSbQmozCKBUO3962wFugOCf6Vzum6rLpkzW91DKsR/idlY8DAwF65rpbm0S6MPmAFY337SMhuCP6/pVO80SC6LMpMTFcAIAAP0qqcoJcsiKsZv3oblWz163jhdLiSSSRWZi4GQQSSMe2KoaV4itLW1ht9nlocvnOcZJO0Dt6c+lWf+EQg2f8fLmTGA20Ae/SnReEoYQCl1IGzliUBB9evStb0LPXcxtXunbYp3l7LcTPfMY5I4j/AKPGm7Lf7Ldh2zya6m2DrbRCTPmbRuyc89+arnTIWt5YC0hSRdrBjnn1+tWYIzDbxRFy5RApc9WwOprCpOMkkjopwlFts//Z"
+            src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APHNWtbWHw1oFxDbxxzzpP58izbmkIkwu5f4MD8+tYdb2sKn/CMeHGXzdxinDbwNv+tP3cfXvz+GKwaBBXpdt/x6w/8AXNf5V5pXpdt/x6w/9c1/lXbgt2Y1tkS0UUV3mBxmrxKnhnw84lVi8c+UERUpiU9W/i/p0qZZPDpjtiwCsm1phsb58A5H54qtqssb+HNARXBeOKcMu8nGZWI47df61i14sZW6Ha1c6iB/DDSJFOdsJkQNIsblwm75z9cZxXSalGq6vP8A2PKX0rI+zFxg7McZyM5/wrzOvS7b/j1h/wCua/yrrw3vt9PQyqOyI7UXQZzckYIG0DHHJz0/CrNFFd0Y8qsYN3OI1TSoLLw9od/GLgS3yTGXzMbMo+0bMc9MZzWNWtqNxHJoOixLNE7xJNvRFwyZkJG498jkVk14h2BXpdt/x6w/9c1/lXmlel23/HpD/wBc1/lXbgt2Y1tkS0UUV3mB/9k="
             width="48"
             height="48"
     /><div
@@ -135,10 +135,10 @@
     ><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:600"
             id="track"
-    ><tspan template-id="title">Ô tour de l'eau (Live)</tspan></p><p
+    ><tspan template-id="title">Black &amp; Blue</tspan></p><p
             style="white-space:pre;font-size:14px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#24292e;font-weight:400"
             id="artist"
-    ><tspan template-id="artist">Nolwenn Leroy</tspan></p><div
+    ><tspan template-id="artist">Backstreet Boys</tspan></p><div
             class="a"
     /></div></div></div></foreignObject>
 </svg>
